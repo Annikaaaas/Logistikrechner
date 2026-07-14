@@ -1,0 +1,6 @@
+.env
+xentral_mcp/.env
+__pycache__/
+*.pyc
+.venv/
+venv/
